@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Jordan's cool website</title>
+        <style>
+            body {
+                margin: 0;
+                background: linear-gradient(to right, purple, black);
+                text-align: center;
+                font-family: Arial, Helvetica, sans-serif;
+            }
+            h1 {
+                margin-top: 150px;
+                font-size: 40px;
+                animation: glow 1.5s infinite alternate;
+            }
+            @keyframes glow {
+                from {text-shadow: 0 0 150px lime;}
+                to {text-shadow: 0 0 25px cyan;}
+            }
+            button {
+                padding: 15px 25px;
+                font-size: 18px;
+                background: lime;
+                border: none;
+                border-radius: 8px;
+                cursor: pointer;
+                margin-top: 20px;
+            }
+            button:hover {
+                background: white;
+                color: black;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Welcome to my website guys new project under maintainance</h1>
+        <p>Upgrading step by step</p>
+        <button onclick="changeColor()">Change background</button>
+
+        <script>
+            function changeColor(){
+                document.body.style.background = "linear-gradient(to right, purple, black)";
+            }
+        </script>
+    </body>
+</html>
